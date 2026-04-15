@@ -2,26 +2,26 @@ import { MapPin, Train, Plane, Building2, Wifi, Coffee } from 'lucide-react';
 import { useInView } from '../hooks/useInView';
 
 const amenities = [
-  { icon: Wifi, label: 'High-Speed WiFi' },
-  { icon: Coffee, label: 'All-Day Refreshments' },
-  { icon: Building2, label: 'Modern Facilities' },
+  { icon: Wifi, label: '高速 WiFi' },
+  { icon: Coffee, label: '全天茶歇' },
+  { icon: Building2, label: '现代化设施' },
 ];
 
 const transport = [
   {
     icon: Train,
-    title: 'By Metro',
-    description: 'M3 Cityringen to Nørreport Station, then 5 min walk. Convenient access from anywhere in Copenhagen.',
+    title: '地铁出行',
+    description: 'M3 城市环线到 Nørreport 站，步行 5 分钟即达。从哥本哈根市内任何地方出发都很便捷。',
   },
   {
     icon: Plane,
-    title: 'From Airport',
-    description: 'CPH Airport → Metro M2 to Nørreport (15 min). Direct connection, no transfers needed.',
+    title: '从机场出发',
+    description: '哥本哈根机场 → M2 地铁到 Nørreport（15 分钟），直达无需换乘。',
   },
   {
     icon: Building2,
-    title: 'Nearby Hotels',
-    description: 'Hotel Sanders (2 min), 71 Nyhavn (8 min), Nobis Copenhagen (5 min). Special rates with code AIDESIGN.',
+    title: '周边酒店',
+    description: 'Hotel Sanders（步行 2 分钟）、71 Nyhavn（8 分钟）、Nobis Copenhagen（5 分钟）。使用优惠码 AIDESIGN 享受特价。',
   },
 ];
 
@@ -37,16 +37,16 @@ export default function Venue() {
         {/* Section Header */}
         <div className="text-center mb-16 sm:mb-20">
           <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-blue-400 mb-4">
-            The Location
+            活动地点
           </span>
           <h2
             className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-5"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}
           >
-            Meet Us in <span className="gradient-text">Copenhagen</span>
+            相约<span className="gradient-text">哥本哈根</span>
           </h2>
           <p className="text-white/40 max-w-xl mx-auto text-lg">
-            A world-class venue in the heart of one of Europe's most inspiring design cities.
+            一座世界级场馆，坐落于欧洲最具设计灵感的城市中心。
           </p>
         </div>
 
@@ -67,7 +67,7 @@ export default function Venue() {
                     <MapPin className="w-8 h-8 text-white" />
                   </div>
                   <p className="text-white font-semibold text-lg">BLOX / DAC</p>
-                  <p className="text-white/40 text-sm">Danish Architecture Center</p>
+                  <p className="text-white/40 text-sm">丹麦建筑中心</p>
                 </div>
               </div>
               {/* Floating dots */}
@@ -82,13 +82,13 @@ export default function Venue() {
                 <MapPin className="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-white font-medium">Bryghuspladsen 10</p>
-                  <p className="text-white/40 text-sm">1473 Copenhagen K, Denmark</p>
+                  <p className="text-white/40 text-sm">1473 哥本哈根 K，丹麦</p>
                 </div>
               </div>
 
               <p className="text-sm text-white/35 leading-relaxed mb-6">
-                BLOX is Copenhagen's premier creative hub — a striking waterfront building designed by OMA/Rem Koolhaas.
-                The perfect blend of architecture, design, and technology under one roof.
+                BLOX 是哥本哈根首屈一指的创意中心——由 OMA / Rem Koolhaas 设计的地标性海滨建筑。
+                建筑、设计与科技在同一屋檐下完美融合。
               </p>
 
               {/* Amenities */}
@@ -111,7 +111,7 @@ export default function Venue() {
             style={{ transitionDelay: '200ms' }}
           >
             <h3 className="text-xl font-semibold text-white mb-6" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-              Getting There
+              如何到达
             </h3>
 
             {transport.map((t, index) => (
@@ -133,11 +133,11 @@ export default function Venue() {
             {/* Fun Fact */}
             <div className="glass-card rounded-xl p-5 border-violet-500/20">
               <p className="text-xs font-semibold text-violet-400 uppercase tracking-wider mb-2">
-                🇩🇰 Why Copenhagen?
+                🇩🇰 为什么选择哥本哈根？
               </p>
               <p className="text-sm text-white/35 leading-relaxed">
-                Ranked #1 in the World Design Rankings, Copenhagen is the UNESCO-designated World Capital of Architecture.
-                Its thriving tech scene and design heritage make it the ideal backdrop for reimagining AI product design.
+                在世界设计排名中位居第一，哥本哈根是联合国教科文组织认定的"世界建筑之都"。
+                蓬勃的科技生态和深厚的设计传统，使其成为重新想象 AI 产品设计的理想舞台。
               </p>
             </div>
           </div>

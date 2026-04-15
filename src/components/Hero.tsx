@@ -20,7 +20,7 @@ export default function Hero() {
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 mb-8 animate-fade-in-up">
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
           <span className="text-sm text-white/70">
-            June 14, 2026 · Copenhagen, Denmark
+            2026 年 6 月 14 日 · 丹麦哥本哈根
           </span>
         </div>
 
@@ -31,9 +31,9 @@ export default function Hero() {
         >
           <span className="text-white">AI</span>
           <span className="gradient-text"> × </span>
-          <span className="text-white">Product</span>
+          <span className="text-white">产品</span>
           <br />
-          <span className="gradient-text">Design</span>
+          <span className="gradient-text">设计</span>
           <span className="text-white"> Meetup</span>
         </h1>
 
@@ -42,9 +42,8 @@ export default function Hero() {
           className="text-lg sm:text-xl text-white/50 max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in-up"
           style={{ animationDelay: '0.3s' }}
         >
-          Where creativity meets intelligence. A full day of workshops, talks,
-          and community-driven inspiration for designers, PMs, and developers
-          shaping the future of AI products.
+          当创意遇见智能。一整天的工作坊、演讲和社区灵感碰撞，
+          为设计师、产品经理和开发者打造，共同探索 AI 产品的未来。
         </p>
 
         {/* CTA Buttons */}
@@ -56,14 +55,14 @@ export default function Hero() {
             href="#register"
             className="group inline-flex items-center gap-2.5 px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-violet-600 to-cyan-600 rounded-2xl hover:from-violet-500 hover:to-cyan-500 transition-all duration-300 shadow-2xl shadow-violet-500/25 hover:shadow-violet-500/40 hover:-translate-y-1"
           >
-            Grab Your Spot
+            立即报名
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </a>
           <a
             href="#schedule"
             className="inline-flex items-center gap-2 px-8 py-4 text-base font-medium text-white/70 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 rounded-2xl transition-all duration-300"
           >
-            View Schedule
+            查看日程
           </a>
         </div>
 
@@ -75,24 +74,24 @@ export default function Hero() {
           <div className="flex flex-col items-center gap-2 p-4 rounded-2xl bg-white/[0.03] border border-white/5">
             <CalendarDays className="w-5 h-5 text-violet-400" />
             <span className="text-2xl font-bold text-white">1</span>
-            <span className="text-xs text-white/40">Full Day</span>
+            <span className="text-xs text-white/40">全天活动</span>
           </div>
           <div className="flex flex-col items-center gap-2 p-4 rounded-2xl bg-white/[0.03] border border-white/5">
             <Users className="w-5 h-5 text-cyan-400" />
             <span className="text-2xl font-bold text-white">200+</span>
-            <span className="text-xs text-white/40">Attendees</span>
+            <span className="text-xs text-white/40">参会者</span>
           </div>
           <div className="flex flex-col items-center gap-2 p-4 rounded-2xl bg-white/[0.03] border border-white/5">
             <MapPin className="w-5 h-5 text-blue-400" />
             <span className="text-2xl font-bold text-white">CPH</span>
-            <span className="text-xs text-white/40">Copenhagen</span>
+            <span className="text-xs text-white/40">哥本哈根</span>
           </div>
         </div>
       </div>
 
       {/* Scroll indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
-        <span className="text-xs text-white/30 tracking-widest uppercase">Scroll</span>
+        <span className="text-xs text-white/30 tracking-widest uppercase">向下滚动</span>
         <div className="w-5 h-8 rounded-full border border-white/20 flex items-start justify-center p-1">
           <div className="w-1 h-2 rounded-full bg-white/40" />
         </div>

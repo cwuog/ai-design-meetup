@@ -2,10 +2,10 @@ import { useState, useEffect } from 'react';
 import { Menu, X, Sparkles } from 'lucide-react';
 
 const navLinks = [
-  { label: 'Highlights', href: '#highlights' },
-  { label: 'Schedule', href: '#schedule' },
-  { label: 'Speakers', href: '#speakers' },
-  { label: 'Venue', href: '#venue' },
+  { label: '活动亮点', href: '#highlights' },
+  { label: '日程安排', href: '#schedule' },
+  { label: '嘉宾阵容', href: '#speakers' },
+  { label: '场地信息', href: '#venue' },
 ];
 
 export default function Navbar() {
@@ -57,7 +57,7 @@ export default function Navbar() {
               href="#register"
               className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-violet-600 to-cyan-600 rounded-xl hover:from-violet-500 hover:to-cyan-500 transition-all duration-300 shadow-lg shadow-violet-500/20 hover:shadow-violet-500/40 hover:-translate-y-0.5"
             >
-              Register Now
+              立即报名
             </a>
           </div>
 
@@ -90,7 +90,7 @@ export default function Navbar() {
               onClick={() => setMobileOpen(false)}
               className="block px-4 py-3 mt-2 text-center font-semibold text-white bg-gradient-to-r from-violet-600 to-cyan-600 rounded-xl"
             >
-              Register Now
+              立即报名
             </a>
           </div>
         </div>

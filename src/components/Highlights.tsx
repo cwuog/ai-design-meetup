@@ -4,43 +4,43 @@ import { useInView } from '../hooks/useInView';
 const highlights = [
   {
     icon: MessageSquare,
-    title: 'Community Roundtables',
-    description: 'Join intimate group discussions on AI product challenges. Share war stories, exchange insights, and build lasting connections with peers.',
+    title: '社区圆桌讨论',
+    description: '参与小组深度对话，探讨 AI 产品设计中的真实挑战。分享实战经验，交流洞察，与同行建立深厚联系。',
     gradient: 'from-violet-500 to-purple-600',
     shadowColor: 'shadow-violet-500/20',
   },
   {
     icon: Wrench,
-    title: 'Hands-on Workshops',
-    description: 'Roll up your sleeves in guided workshops. Prototype AI features, explore design tooling, and walk away with real skills you can apply Monday.',
+    title: '动手工作坊',
+    description: '在导师指导下亲手实践。快速原型制作 AI 功能，探索设计工具链，带走周一就能用的真实技能。',
     gradient: 'from-cyan-500 to-blue-600',
     shadowColor: 'shadow-cyan-500/20',
   },
   {
     icon: Image,
-    title: 'User Showcase Gallery',
-    description: 'Exhibit your AI-powered projects in our curated gallery. Get feedback from industry leaders and inspire the community with your work.',
+    title: '用户作品展示',
+    description: '在策划画廊中展示你的 AI 项目。获得行业领袖的反馈，用你的作品激发社区灵感。',
     gradient: 'from-blue-500 to-indigo-600',
     shadowColor: 'shadow-blue-500/20',
   },
   {
     icon: Lightbulb,
-    title: 'Lightning Talks',
-    description: 'Fast-paced 5-minute presentations from practitioners. Discover unexpected ideas, new tools, and fresh perspectives on AI product design.',
+    title: '闪电演讲',
+    description: '来自一线实践者的 5 分钟快节奏分享。发现意想不到的创意、新工具和关于 AI 产品设计的全新视角。',
     gradient: 'from-amber-500 to-orange-600',
     shadowColor: 'shadow-amber-500/20',
   },
   {
     icon: Handshake,
-    title: 'Networking Lounge',
-    description: 'A curated space for meaningful connections. Our facilitated networking sessions match you with relevant peers based on your interests.',
+    title: '社交沙龙',
+    description: '专为有效社交设计的空间。基于你的兴趣和专长，智能匹配相关领域的同行，促成有意义的连接。',
     gradient: 'from-emerald-500 to-teal-600',
     shadowColor: 'shadow-emerald-500/20',
   },
   {
     icon: Rocket,
-    title: 'AI Demo Arena',
-    description: 'Watch live demos of cutting-edge AI products. Vote for your favorites and meet the teams behind the most innovative AI design solutions.',
+    title: 'AI Demo 竞技场',
+    description: '观看前沿 AI 产品的现场演示，为你最喜欢的作品投票，与最具创新力的 AI 设计团队面对面交流。',
     gradient: 'from-rose-500 to-pink-600',
     shadowColor: 'shadow-rose-500/20',
   },
@@ -58,16 +58,16 @@ export default function Highlights() {
         {/* Section Header */}
         <div className="text-center mb-16 sm:mb-20">
           <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-violet-400 mb-4">
-            What Awaits You
+            精彩等你来
           </span>
           <h2
             className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-5"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}
           >
-            More Than Just <span className="gradient-text">Talks</span>
+            不只是<span className="gradient-text">演讲</span>
           </h2>
           <p className="text-white/40 max-w-xl mx-auto text-lg">
-            An immersive experience designed for doers. Connect, create, and level up your AI product skills.
+            为实干者打造的沉浸式体验。在这里连接、创造，全面提升你的 AI 产品设计能力。
           </p>
         </div>
 

@@ -13,19 +13,19 @@ interface FormData {
 }
 
 const roles: { value: Role; label: string; icon: React.ElementType }[] = [
-  { value: 'designer', label: 'Designer', icon: Palette },
-  { value: 'pm', label: 'Product Manager', icon: Users },
-  { value: 'developer', label: 'Developer', icon: Code },
-  { value: 'other', label: 'Other', icon: Sparkles },
+  { value: 'designer', label: '设计师', icon: Palette },
+  { value: 'pm', label: '产品经理', icon: Users },
+  { value: 'developer', label: '开发者', icon: Code },
+  { value: 'other', label: '其他', icon: Sparkles },
 ];
 
 const interestOptions = [
-  'AI Prototyping',
-  'Design Systems',
-  'User Research',
-  'Ethics in AI',
-  'Prompt Engineering',
-  'Cross-functional Collaboration',
+  'AI 原型制作',
+  '设计系统',
+  '用户研究',
+  'AI 伦理',
+  '提示词工程',
+  '跨职能协作',
 ];
 
 export default function Register() {
@@ -65,13 +65,13 @@ export default function Register() {
               <CheckCircle2 className="w-8 h-8 text-white" />
             </div>
             <h3 className="text-2xl font-bold text-white mb-3" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-              You're In! 🎉
+              报名成功！🎉
             </h3>
             <p className="text-white/40 mb-2">
-              We've saved a spot for you, <span className="text-white font-medium">{formData.name}</span>.
+              我们已为你预留了席位，<span className="text-white font-medium">{formData.name}</span>。
             </p>
             <p className="text-sm text-white/30">
-              Check your inbox at <span className="text-cyan-400">{formData.email}</span> for confirmation details and your personalized agenda.
+              请查看 <span className="text-cyan-400">{formData.email}</span> 的收件箱，获取确认详情和你的专属日程。
             </p>
           </div>
         </div>
@@ -89,16 +89,16 @@ export default function Register() {
         {/* Section Header */}
         <div className="text-center mb-12">
           <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-emerald-400 mb-4">
-            Secure Your Spot
+            锁定你的席位
           </span>
           <h2
             className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-5"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}
           >
-            Join the <span className="gradient-text">Meetup</span>
+            加入 <span className="gradient-text">Meetup</span>
           </h2>
           <p className="text-white/40 max-w-lg mx-auto text-lg">
-            Free admission. Limited to 200 seats. Register now and be part of Copenhagen's biggest AI design event.
+            免费参加，仅限 200 个席位。立即报名，成为哥本哈根最盛大 AI 设计活动的一员。
           </p>
         </div>
 
@@ -113,18 +113,18 @@ export default function Register() {
             {/* Name + Email row */}
             <div className="grid sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-sm font-medium text-white/60 mb-2">Full Name *</label>
+                <label className="block text-sm font-medium text-white/60 mb-2">姓名 *</label>
                 <input
                   type="text"
                   required
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  placeholder="Your name"
+                  placeholder="请输入你的姓名"
                   className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-white/20 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/20 transition-colors text-sm"
                 />
               </div>
               <div>
-                <label className="block text-sm font-medium text-white/60 mb-2">Email *</label>
+                <label className="block text-sm font-medium text-white/60 mb-2">邮箱 *</label>
                 <input
                   type="email"
                   required
@@ -138,19 +138,19 @@ export default function Register() {
 
             {/* Company */}
             <div>
-              <label className="block text-sm font-medium text-white/60 mb-2">Company / Organization</label>
+              <label className="block text-sm font-medium text-white/60 mb-2">公司 / 组织</label>
               <input
                 type="text"
                 value={formData.company}
                 onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                placeholder="Where do you work?"
+                placeholder="你所在的公司或组织"
                 className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-white/20 focus:outline-none focus:border-violet-500/50 focus:ring-1 focus:ring-violet-500/20 transition-colors text-sm"
               />
             </div>
 
             {/* Role Selection */}
             <div>
-              <label className="block text-sm font-medium text-white/60 mb-3">Your Role *</label>
+              <label className="block text-sm font-medium text-white/60 mb-3">你的角色 *</label>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                 {roles.map((r) => (
                   <button
@@ -172,7 +172,7 @@ export default function Register() {
 
             {/* Interest Tags */}
             <div>
-              <label className="block text-sm font-medium text-white/60 mb-3">Topics of Interest</label>
+              <label className="block text-sm font-medium text-white/60 mb-3">感兴趣的话题</label>
               <div className="flex flex-wrap gap-2">
                 {interestOptions.map((interest) => (
                   <button
@@ -198,11 +198,11 @@ export default function Register() {
               className="w-full flex items-center justify-center gap-2.5 px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-violet-600 to-cyan-600 rounded-2xl hover:from-violet-500 hover:to-cyan-500 transition-all duration-300 shadow-2xl shadow-violet-500/20 hover:shadow-violet-500/40 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:shadow-violet-500/20 disabled:hover:from-violet-600 disabled:hover:to-cyan-600"
             >
               <Send className="w-5 h-5" />
-              Register for Free
+              免费报名
             </button>
 
             <p className="text-center text-xs text-white/20">
-              By registering you agree to our code of conduct. We respect your privacy — no spam, ever.
+              报名即表示你同意我们的行为准则。我们尊重你的隐私——绝不发送垃圾邮件。
             </p>
           </div>
         </form>

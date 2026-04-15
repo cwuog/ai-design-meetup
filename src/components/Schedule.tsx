@@ -13,95 +13,95 @@ interface ScheduleItem {
 const schedule: ScheduleItem[] = [
   {
     time: '08:30',
-    title: 'Doors Open & Breakfast',
-    description: 'Registration, coffee, pastries, and early networking. Pick up your badge and welcome kit.',
+    title: '开门签到 & 早餐',
+    description: '签到领取参会证和欢迎礼包，享用咖啡和丹麦酥，开始早场社交。',
     type: 'break',
     icon: Coffee,
   },
   {
     time: '09:15',
-    title: 'Opening Keynote: The AI-Native Design Era',
+    title: '开场主题演讲：AI 原生设计时代',
     speaker: 'Sarah Chen',
-    description: 'How AI is fundamentally reshaping the product design process — from ideation to pixel-perfect prototypes.',
+    description: 'AI 如何从根本上重塑产品设计流程——从创意构思到像素级精确的原型设计。',
     type: 'talk',
     icon: Mic2,
   },
   {
     time: '10:00',
-    title: 'Designing Trust in AI Products',
+    title: '构建 AI 产品中的用户信任',
     speaker: 'Marcus Rivera',
-    description: 'A deep-dive into building user trust through transparent AI interactions, explainability, and ethical design patterns.',
+    description: '深入探讨如何通过透明的 AI 交互、可解释性和伦理设计模式来建立用户信任。',
     type: 'talk',
     icon: Mic2,
   },
   {
     time: '10:45',
-    title: 'Coffee Break & Showcase Gallery',
-    description: 'Browse the community showcase gallery. Vote for your favorite AI projects and meet the creators.',
+    title: '茶歇 & 作品展览',
+    description: '浏览社区作品展览，为你最喜欢的 AI 项目投票，与创作者面对面交流。',
     type: 'break',
     icon: Coffee,
   },
   {
     time: '11:15',
-    title: 'Workshop: Prototyping with AI Tools',
+    title: '工作坊：AI 工具快速原型制作',
     speaker: 'Elena Kowalski',
-    description: 'Hands-on session — build a working AI prototype in 90 minutes using the latest design and coding tools.',
+    description: '实操环节——在 90 分钟内使用最新的设计和编码工具，构建一个可运行的 AI 原型。',
     type: 'workshop',
     icon: Wrench,
   },
   {
     time: '12:45',
-    title: 'Lunch & Networking',
-    description: 'Enjoy a curated Nordic lunch. Facilitated networking tables organized by interest and expertise.',
+    title: '午餐 & 社交',
+    description: '享用精选北欧午餐。按兴趣和专长分组的引导式社交桌，让对话更有深度。',
     type: 'break',
     icon: Coffee,
   },
   {
     time: '14:00',
-    title: 'Panel: PMs × Designers × Engineers',
-    speaker: 'Panel Discussion',
-    description: 'How cross-functional teams are shipping AI products. Real stories of collaboration, conflict, and breakthroughs.',
+    title: '圆桌讨论：产品经理 × 设计师 × 工程师',
+    speaker: '嘉宾座谈',
+    description: '跨职能团队如何高效交付 AI 产品。真实的协作故事、冲突和突破。',
     type: 'talk',
     icon: Users,
   },
   {
     time: '15:00',
-    title: 'Workshop: Design Systems for AI',
+    title: '工作坊：面向 AI 的设计系统',
     speaker: 'Akira Tanaka',
-    description: 'Build adaptive component libraries that gracefully handle AI-generated content, loading states, and uncertainty.',
+    description: '构建自适应组件库，优雅地处理 AI 生成内容、加载状态和不确定性。',
     type: 'workshop',
     icon: Wrench,
   },
   {
     time: '16:30',
-    title: 'Lightning Talks & AI Demo Arena',
-    description: 'Five rapid-fire talks followed by live product demos. The audience picks the most innovative AI solution.',
+    title: '闪电演讲 & AI Demo 竞技场',
+    description: '五场快节奏演讲，紧接现场产品演示。观众票选最具创新力的 AI 解决方案。',
     type: 'ceremony',
     icon: Trophy,
   },
   {
     time: '17:30',
-    title: 'Closing Keynote & Community Awards',
+    title: '闭幕演讲 & 社区颁奖',
     speaker: 'Dr. Lena Björk',
-    description: 'Reflections on the day, community awards for outstanding projects, and a vision for AI product design\'s future.',
+    description: '回顾精彩的一天，为杰出项目颁奖，展望 AI 产品设计的未来方向。',
     type: 'ceremony',
     icon: Trophy,
   },
   {
     time: '18:15',
-    title: 'Afterparty & Live Music',
-    description: 'Unwind at our rooftop afterparty with craft cocktails, live DJ, and panoramic views of Copenhagen.',
+    title: 'Afterparty & 现场音乐',
+    description: '在天台派对放松身心，享受精酿鸡尾酒、现场 DJ 和哥本哈根全景。',
     type: 'social',
     icon: Music,
   },
 ];
 
 const typeStyles: Record<string, { dot: string; badge: string; badgeText: string }> = {
-  talk: { dot: 'bg-violet-500', badge: 'bg-violet-500/10 text-violet-400', badgeText: 'Talk' },
-  workshop: { dot: 'bg-cyan-500', badge: 'bg-cyan-500/10 text-cyan-400', badgeText: 'Workshop' },
-  break: { dot: 'bg-amber-500', badge: 'bg-amber-500/10 text-amber-400', badgeText: 'Break' },
-  social: { dot: 'bg-rose-500', badge: 'bg-rose-500/10 text-rose-400', badgeText: 'Social' },
-  ceremony: { dot: 'bg-emerald-500', badge: 'bg-emerald-500/10 text-emerald-400', badgeText: 'Special' },
+  talk: { dot: 'bg-violet-500', badge: 'bg-violet-500/10 text-violet-400', badgeText: '演讲' },
+  workshop: { dot: 'bg-cyan-500', badge: 'bg-cyan-500/10 text-cyan-400', badgeText: '工作坊' },
+  break: { dot: 'bg-amber-500', badge: 'bg-amber-500/10 text-amber-400', badgeText: '休息' },
+  social: { dot: 'bg-rose-500', badge: 'bg-rose-500/10 text-rose-400', badgeText: '社交' },
+  ceremony: { dot: 'bg-emerald-500', badge: 'bg-emerald-500/10 text-emerald-400', badgeText: '特别环节' },
 };
 
 export default function Schedule() {
@@ -116,16 +116,16 @@ export default function Schedule() {
         {/* Section Header */}
         <div className="text-center mb-16 sm:mb-20">
           <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-cyan-400 mb-4">
-            The Day's Journey
+            一天的旅程
           </span>
           <h2
             className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-5"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}
           >
-            Full Day <span className="gradient-text">Agenda</span>
+            全天<span className="gradient-text">日程</span>
           </h2>
           <p className="text-white/40 max-w-xl mx-auto text-lg">
-            June 14, 2026 — A carefully curated day packed with inspiration, learning, and connections.
+            2026 年 6 月 14 日——精心策划的一天，充满灵感、学习和连接。
           </p>
         </div>
 
