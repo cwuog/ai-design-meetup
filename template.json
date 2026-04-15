@@ -1,0 +1,38 @@
+{
+  "id": "react-tailwind-v3",
+  "name": "React + TypeScript + Tailwind v4",
+  "description": "现代化 React 项目，使用 React 19 + Tailwind CSS v4",
+  "type": "complex",
+  "version": "2.0.0",
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.2.4",
+    "@tailwindcss/vite": "^4.1.18",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.548.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.3",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.2"
+  },
+  "features": [
+    "React 19",
+    "TypeScript 5",
+    "Tailwind CSS v4",
+    "lucide-react 图标库",
+    "shadcn/ui 工具库",
+    "Vite 5",
+    "HMR Bridge",
+    "预配置 Vite（host + allowedHosts）"
+  ],
+  "port": 8000,
+  "keywords": ["react", "typescript", "tailwind", "complex"]
+}
