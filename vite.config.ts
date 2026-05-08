@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: './', // 使用相对路径，支持 file:// 协议访问
+  base: '/ai-design-meetup/', // 如果使用./时是相对路径，支持 file:// 协议访问
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),

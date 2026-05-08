@@ -8,9 +8,11 @@
     "build": "tsc && vite build",
     "build:prod": "tsc --project tsconfig.build.json && vite build",
     "preview": "vite preview",
-    "publish": "node scripts/publish.js"
+    "publish": "node scripts/publish.js",
+    "deploy": "pnpm build && gh-pages -d dist -o github"
   },
   "dependencies": {
+    "@octopus-sdk/browser-rum": "latest",
     "@radix-ui/react-slot": "^1.2.4",
     "@tailwindcss/vite": "^4.1.18",
     "class-variance-authority": "^0.7.1",
@@ -18,14 +20,14 @@
     "lucide-react": "^0.548.0",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
-    "tailwind-merge": "^3.4.0",
-    "@octopus-sdk/browser-rum": "latest"
+    "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
     "@types/node": "^25.0.3",
     "@types/react": "^19.2.3",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^4.3.1",
+    "gh-pages": "^6.3.0",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.5.3",
     "vite": "^5.4.2"
