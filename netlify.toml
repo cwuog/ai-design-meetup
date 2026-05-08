@@ -1,0 +1,13 @@
+[build]
+  command = "pnpm build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# 单页应用：非文件请求都回退到 index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

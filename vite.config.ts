@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/ai-design-meetup/', // 如果使用./时是相对路径，支持 file:// 协议访问
+  base: '/', // Netlify 部署使用根路径；GitHub Pages 需改为 '/ai-design-meetup/'
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),

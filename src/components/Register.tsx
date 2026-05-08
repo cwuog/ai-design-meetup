@@ -48,9 +48,32 @@ export default function Register() {
     }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setLoading(true);
+    setError('');
+
+    try {
+      const res = await fetch('/.netlify/functions/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      if (!res.ok) {
+        const data = await res.json();
+        throw new Error(data.error || '提交失败');
+      }
+
+      setSubmitted(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '网络错误，请重试');
+    } finally {
+      setLoading(false);
+    }
   };
 
   if (submitted) {
@@ -191,14 +214,21 @@ export default function Register() {
               </div>
             </div>
 
+            {/* Error Message */}
+            {error && (
+              <div className="text-sm text-red-400 text-center bg-red-500/10 border border-red-500/20 rounded-xl px-4 py-3">
+                {error}
+              </div>
+            )}
+
             {/* Submit */}
             <button
               type="submit"
-              disabled={!formData.name || !formData.email || !formData.role}
+              disabled={!formData.name || !formData.email || !formData.role || loading}
               className="w-full flex items-center justify-center gap-2.5 px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-violet-600 to-cyan-600 rounded-2xl hover:from-violet-500 hover:to-cyan-500 transition-all duration-300 shadow-2xl shadow-violet-500/20 hover:shadow-violet-500/40 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:shadow-violet-500/20 disabled:hover:from-violet-600 disabled:hover:to-cyan-600"
             >
-              <Send className="w-5 h-5" />
-              免费报名
+              <Send className={`w-5 h-5 ${loading ? 'animate-pulse' : ''}`} />
+              {loading ? '提交中...' : '免费报名'}
             </button>
 
             <p className="text-center text-xs text-white/20">

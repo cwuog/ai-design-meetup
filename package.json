@@ -14,6 +14,7 @@
   "dependencies": {
     "@octopus-sdk/browser-rum": "latest",
     "@radix-ui/react-slot": "^1.2.4",
+    "@supabase/supabase-js": "^2.105.3",
     "@tailwindcss/vite": "^4.1.18",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -23,6 +24,7 @@
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
+    "@netlify/functions": "^5.2.0",
     "@types/node": "^25.0.3",
     "@types/react": "^19.2.3",
     "@types/react-dom": "^19.2.3",
